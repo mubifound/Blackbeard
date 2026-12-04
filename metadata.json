@@ -1,0 +1,6 @@
+{
+  "name": "Blackbeard Dublin | Premium Barber & Grooming Experience",
+  "description": "Discover Blackbeard, a professional barbershop in Dublin 1. Explore precision haircuts, beard grooming and hot towel treatments. Book your appointment online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,25 @@
-<div align="center">
+# Blackbeard Dublin — Premium Barber & Grooming Experience
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official website for **Blackbeard**, a professional barbershop located at Liberty Corner, Unit 9, James Joyce Street, Mountjoy, Dublin 1, D01 K7N1, Ireland.
 
-  <h1>Built with AI Studio</h2>
+## Business Details
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Address**: Liberty Corner, Unit 9, James Joyce Street, Mountjoy, Dublin 1, D01 K7N1, Ireland
+- **Phone**: +353 83 088 2425
+- **Instagram**: https://www.instagram.com/blackbeardireland/
+- **Fresha Online Booking**: https://www.fresha.com/a/blackbeard-barbershop-dublin-9-james-joyce-street-rylp82hz
+- **Opening Hours**: Mon–Sat 10:00 AM – 7:00 PM · Sun 11:00 AM – 5:00 PM
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Frontend**: React 19, TypeScript, Tailwind CSS v4, Motion, Lucide Icons, `@vis.gl/react-google-maps`
+- **Backend**: Express (`server.ts`) providing `/api/place-details` (Places API New), `/api/fresha-menu` (live Fresha barbers & verified client reviews), and `/api/enquiry` validation & storage
+
+## Local Development & Production Build
+
+```bash
+npm install
+npm run dev
+npm run build
+npm start
+```
